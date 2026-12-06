@@ -69,48 +69,41 @@
       </header>
       <div class="window-menu"><span>Archivo</span><span>Editar</span><span>Ver</span><span>Ayuda</span></div>
       <div class="window-body project-list">
-        <article>
-          <div>
-            <p class="tag">NUTRIFY</p>
-            <h2>Integración cloud y autenticación</h2>
-            <p>Backend con autenticación, perfiles, comercios, moderación y búsqueda geográfica con Georef Argentina.</p>
-            <p class="tech">Python · Django · DRF · PostgreSQL · SQLite · JWT · OAuth · Docker Compose · Render</p>
-          </div>
+        <article class="project-card">
+          <p class="tag">PROYECTO NUTRIFY</p>
+          <h2>Integración cloud y autenticación de usuarios</h2>
+          <p class="project-description">Desarrollo backend con autenticación de usuarios y gestión de perfiles y comercios. Incluye moderación de solicitudes, búsqueda geográfica mediante Georef Argentina y despliegue con Docker Compose en Render.</p>
+          <p class="tech"><strong>Tecnologías:</strong> Python · Django · Django REST Framework · PostgreSQL · SQLite · JWT · Google OAuth · Docker Compose · Render · Georef Argentina</p>
         </article>
-        <article>
-          <div>
-            <p class="tag">FÉNIX</p>
-            <h2>Sistema de autorreparación cloud</h2>
-            <p>Logging JSON no bloqueante, rotación con Gzip, alertas de Telegram y pruebas de resiliencia.</p>
-            <p class="tech">Python 3.12 · AWS · EC2 · S3 · SQS · DLQ · LocalStack · FastAPI · pytest</p>
-            <a href="https://github.com/FernandaPuca1811/Proyecto_fenix" target="_blank" rel="noopener">Abrir repositorio</a>
-          </div>
+        <article class="project-card">
+          <p class="tag">PROYECTO · UPATECO</p>
+          <h2>Fénix — Sistema de autorreparación cloud</h2>
+          <p class="project-role">Ingeniera de observabilidad y comunicación externa</p>
+          <p class="project-description">Implementé un pipeline de logging JSON estructurado y no bloqueante, con marcas de tiempo UTC y correlación de eventos. Añadí rotación de logs comprimidos, alertas de Telegram con clasificación de errores y pruebas de integración para verificar la resiliencia del pipeline.</p>
+          <p class="tech"><strong>Tecnologías:</strong> Python 3.12 · AWS Boto3 · EC2 · S3 · SQS · DLQ · LocalStack · FastAPI · Telegram Bot API · pytest · Gzip · Git</p>
+          <a class="repo-link" href="https://github.com/FernandaPuca1811/Proyecto_fenix" target="_blank" rel="noopener">↗ Repositorio: Fénix</a>
         </article>
-        <article>
-          <div>
-            <p class="tag">VULCANO PAY</p>
-            <h2>Webhooks seguros y arquitectura de eventos</h2>
-            <p>Sanitización CLI, excepciones de dominio, validaciones HMAC-SHA256 y mensajes de cola.</p>
-            <p class="tech">Python 3.12 · FastAPI · SQS · LocalStack · HMAC-SHA256 · pytest</p>
-            <a href="https://github.com/crescendollow/vulcano-pay" target="_blank" rel="noopener">Abrir repositorio</a>
-          </div>
+        <article class="project-card">
+          <p class="tag">PROYECTO VULCANO PAY · UPATECO</p>
+          <h2>Vulcano Pay — Webhooks seguros y arquitectura de eventos</h2>
+          <p class="project-role">Ingeniera de robustez de entradas, sanitización y excepciones</p>
+          <p class="project-description">Diseñé validadores para argumentos de línea de comandos, nombres de colas, long polling y URLs antes de cualquier operación de red. También estructuré excepciones de dominio para fallos de SQS, mensajes corruptos y errores de firma o marca de tiempo HMAC.</p>
+          <p class="tech"><strong>Tecnologías:</strong> Python 3.12 · argparse · expresiones regulares · FastAPI · Amazon SQS · LocalStack · HMAC-SHA256 · pytest</p>
+          <a class="repo-link" href="https://github.com/crescendollow/vulcano-pay" target="_blank" rel="noopener">↗ Repositorio: Vulcano Pay</a>
         </article>
-        <article>
-          <div>
-            <p class="tag">TRITÓN</p>
-            <h2>Telemetría multicloud</h2>
-            <p>Monitoreo asíncrono, TaskGroup, manejo de fallos de red y cierre ordenado de recursos.</p>
-            <p class="tech">Python 3.12 · asyncio · TaskGroup · argparse · httpx · logging JSON · PEP 765</p>
-            <a href="https://github.com/FernandaPuca1811/triton_monitor" target="_blank" rel="noopener">Abrir repositorio</a>
-          </div>
+        <article class="project-card">
+          <p class="tag">PROYECTO · UPATECO</p>
+          <h2>Triton Telemetry — Monitoreo multicloud asíncrono</h2>
+          <p class="project-role">Coordinadora de integración y flujo CLI</p>
+          <p class="project-description">Diseñé el orquestador CLI con validaciones de entrada y modos nominal, debug y emergency. Implementé captura paralela de fallos de red con TaskGroup y grupos de excepciones, además del cierre ordenado del pipeline de logs.</p>
+          <p class="tech"><strong>Tecnologías:</strong> Python 3.12 · asyncio · TaskGroup · argparse · httpx · logging JSON · PEP 765</p>
+          <a class="repo-link" href="https://github.com/FernandaPuca1811/triton_monitor" target="_blank" rel="noopener">↗ Repositorio: Triton Telemetry</a>
         </article>
-        <article>
-          <div>
-            <p class="tag">UPATECO</p>
-            <h2>Laboratorios de virtualización</h2>
-            <p>Máquinas virtuales independientes, administración de recursos, snapshots y documentación técnica.</p>
-            <p class="tech">VirtualBox · Git · GitHub</p>
-          </div>
+        <article class="project-card">
+          <p class="tag">UNIVERSIDAD UPATECO</p>
+          <h2>Laboratorios de virtualización e infraestructura</h2>
+          <p class="project-description">Creación, administración y monitoreo de máquinas virtuales independientes sobre hipervisores. Mantuve el código y la documentación técnica de los laboratorios bajo control de versiones.</p>
+          <p class="tech"><strong>Tecnologías:</strong> VirtualBox · Git · GitHub</p>
         </article>
       </div>
     </section>

@@ -235,15 +235,15 @@ body {
   background: #f7f7ff;
 }
 
-.project-list article {
-  position: relative;
-  padding: 12px;
+.project-card {
+  padding: 15px 16px;
   background: #fff;
-  border: 1px solid #aaa;
+  border: 1px solid #a3a3a3;
   border-left: 5px solid var(--cyan);
+  box-shadow: 2px 2px 0 #ddd;
 }
 
-.project-list article:nth-child(even) {
+.project-card:nth-child(even) {
   border-left-color: var(--pink);
 }
 
@@ -252,19 +252,40 @@ body {
   margin-bottom: 5px;
 }
 
-.project-list p {
+.project-list .project-description,
+.project-list .project-role {
   line-height: 1.45;
   margin-bottom: 5px;
+}
+
+.project-list .project-role {
+  color: #333;
+  font-style: italic;
 }
 
 .project-list .tech {
   color: #555;
   font-size: 11px;
+  line-height: 1.5;
+  margin: 8px 0;
 }
 
-.project-list a {
+.project-list .repo-link {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 5px 8px;
+  border: 1px solid #777;
+  border-right-color: #222;
+  border-bottom-color: #222;
+  background: #e8e8ff;
   color: #000080;
   font-weight: bold;
+  text-decoration: none;
+}
+
+.project-list .repo-link:hover {
+  background: #d7d7ff;
+  text-decoration: underline;
 }
 
 .skills-body h2 {
