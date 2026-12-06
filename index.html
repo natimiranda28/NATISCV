@@ -1,83 +1,202 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio profesional de Natalia Miranda, infraestructura Cloud, DevOps, soporte IT y Help Desk.">
   <link rel="icon" href="../img/favicon.png" type="image/x-icon">
-  <title>Maria Natalia Miranda - Portfolio</title>
-
+  <title>Natalia Miranda | Cloud & DevOps</title>
   <link rel="stylesheet" href="../CSS/Style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
+  <main class="desktop" aria-label="Escritorio de Natalia Miranda">
+    <div class="desktop-icons">
+      <button class="desktop-icon" type="button" data-window="profile-window" aria-label="Abrir perfil profesional">
+        <img src="../img/hgvgh.png" alt="">
+        <span>Mi perfil</span>
+      </button>
 
-  <header class="apple-header">
-  <div class="header-content">
-    <img src="../img/profile.png" class="profile-img" alt="Foto de perfil">
-    
-    <div class="header-text">
-      <h1>Maria Natalia Miranda</h1>
-      <h2>Programadora Full Stack</h2>
-      <a href="../media/NATALIA MIRANDA 2025 - CV.pdf" class="btn-cv" download>
-        📄 Descargar CV
+      <button class="desktop-icon" type="button" data-window="projects-window" aria-label="Abrir proyectos">
+        <img src="../img/proyectos.png" alt="">
+        <span>Proyectos</span>
+      </button>
+
+      <button class="desktop-icon" type="button" data-window="skills-window" aria-label="Abrir habilidades, educación, certificaciones e idiomas">
+        <img src="../img/educacion y certidicaciones.png" alt="">
+        <span>Formación y<br>habilidades</span>
+      </button>
+
+      <button class="desktop-icon" type="button" data-window="contact-window" aria-label="Abrir datos de contacto">
+        <img src="../img/datos_contacto.png" alt="">
+        <span>Contacto</span>
+      </button>
+
+      <a class="desktop-icon" href="../media/Natalia_Miranda_2027.pdf" download aria-label="Descargar currículum">
+        <img src="../img/descargar_cv.png" alt="">
+        <span>Descargar<br>CV</span>
       </a>
     </div>
-  </div>
-</header>
 
-  <!-- CUERPO -->
-  <div class="container">
-
-    <section>
-      <h3>💡 Sobre Mí</h3>
-      <p>
-        Soy una programadora apasionada con formación como Full Stack Developer y experiencia en SAP ABAP.
-        Combino creatividad y lógica para resolver problemas y crear soluciones útiles. Ofrezco planes accesibles para negocios pequeños y medianos.
-        Mi objetivo es crecer profesionalmente y contribuir a proyectos innovadores en el mundo de la tecnología
-      </p>
-    </section>
-
-    <section>
-      <h3>🚀 Proyectos Destacados</h3>
-      <ul>
-        <li><a href="https://chloe-indumentaria.onrender.com/" target="_blank">Chloe - Tienda de ropa y marroquineria</a></li>
-        <p> EN CONSTRUCCION: Esta pagina es una landing page para una tienda de ropa ubicada en Salta capital, Argentina. Muestra productos que ofrecen y tipos de pagos. Proximamente migrara a Django para convertirla en ecommerce.</p>
-        <li><a href="https://amanecereshotelsalta.netlify.app/" target="_blank">Amaneceres Hotel</a></li>
-        <p> Una página web interactiva para Amaneceres Hotel, desarrollada usando HTML y Bootstrap para una estructura limpia y responsive, con CSS personalizado (CLS) para un estilo visual acorde al concepto del hotel.</p>
-
-        <li><a href="https://wwwwapas.netlify.app/" target ="_blank">Wwwapas</a></li>
-        <p> Plataforma web desarrollada para Digitalers Telecom, como parte de un proyecto. Las teconologias usadas fueron HTML, CSS y Javascript</p>
-      </ul>
-    </section>
-
-    <section>
-      <h3>🛠 Habilidades Técnicas</h3>
-      <div class="tags">
-        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
-        <span>Java</span><span>SAP</span><span>ABAP</span><span>Git</span><span>Bootstrap</span>
+    <section class="window active" id="profile-window" role="dialog" aria-modal="false" aria-labelledby="profile-title">
+      <header class="titlebar">
+        <span class="titlebar-title"><img src="../img/hgvgh.png" alt=""> <span id="profile-title">perfil_profesional.txt</span></span>
+        <div class="window-controls">
+          <button type="button" aria-label="Minimizar">_</button>
+          <button type="button" aria-label="Cerrar" class="close-window">×</button>
+        </div>
+      </header>
+      <div class="window-menu"><span>Archivo</span><span>Editar</span><span>Ver</span><span>Ayuda</span></div>
+      <div class="window-body profile-body">
+        <img class="profile-photo" src="../img/profile.png" alt="Natalia Miranda">
+        <div>
+          <p class="path">C:\USUARIOS\NATALIA\MIS_DOCUMENTOS\PERFIL</p>
+          <h1>Natalia Miranda</h1>
+          <p class="subtitle">Infraestructura Cloud · DevOps · Soporte IT · Help Desk</p>
+          <p>Estudiante de la Tecnicatura Universitaria en Gestión de Infraestructura Cloud y DevOps en UPATECO (Salta). Formación en Linux, Python, redes, virtualización y proveedores cloud como Google Cloud Platform y Amazon Web Services.</p>
+          <p>Experiencia en proyectos académicos y personales con metodologías de desarrollo, control de versiones y documentación técnica. Orientada a resolver problemas con criterio analítico, adaptabilidad y compromiso.</p>
+          <p class="availability"><strong>Estado:</strong> Disponible de inmediato · Híbrida o remota · Horarios flexibles</p>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h3>📚 Estudios y Certificaciones</h3>
-      <ul>
-        <li>Técnico Universitario en Programación (UNSa -en curso)</li>
-        <li>Ingles C1 - EF Certification - 2025</li>
-        <li>Python/Django developer - Telecom Digitalers - 2025</li>
-        <li>Bootcamp SAP ABAP - Accenture - 2024</li>
-        <li>Scrum Master Certificate - 2023</li>
-      </ul>
+    <section class="window" id="projects-window" role="dialog" aria-modal="false" aria-labelledby="projects-title">
+      <header class="titlebar">
+        <span class="titlebar-title"><img src="../img/proyectos.png" alt=""> <span id="projects-title">mis_proyectos</span></span>
+        <div class="window-controls">
+          <button type="button" aria-label="Minimizar">_</button>
+          <button type="button" aria-label="Cerrar" class="close-window">×</button>
+        </div>
+      </header>
+      <div class="window-menu"><span>Archivo</span><span>Editar</span><span>Ver</span><span>Ayuda</span></div>
+      <div class="window-body project-list">
+        <article>
+          <div>
+            <p class="tag">NUTRIFY</p>
+            <h2>Integración cloud y autenticación</h2>
+            <p>Backend con autenticación, perfiles, comercios, moderación y búsqueda geográfica con Georef Argentina.</p>
+            <p class="tech">Python · Django · DRF · PostgreSQL · SQLite · JWT · OAuth · Docker Compose · Render</p>
+          </div>
+        </article>
+        <article>
+          <div>
+            <p class="tag">FÉNIX</p>
+            <h2>Sistema de autorreparación cloud</h2>
+            <p>Logging JSON no bloqueante, rotación con Gzip, alertas de Telegram y pruebas de resiliencia.</p>
+            <p class="tech">Python 3.12 · AWS · EC2 · S3 · SQS · DLQ · LocalStack · FastAPI · pytest</p>
+            <a href="https://github.com/FernandaPuca1811/Proyecto_fenix" target="_blank" rel="noopener">Abrir repositorio</a>
+          </div>
+        </article>
+        <article>
+          <div>
+            <p class="tag">VULCANO PAY</p>
+            <h2>Webhooks seguros y arquitectura de eventos</h2>
+            <p>Sanitización CLI, excepciones de dominio, validaciones HMAC-SHA256 y mensajes de cola.</p>
+            <p class="tech">Python 3.12 · FastAPI · SQS · LocalStack · HMAC-SHA256 · pytest</p>
+            <a href="https://github.com/crescendollow/vulcano-pay" target="_blank" rel="noopener">Abrir repositorio</a>
+          </div>
+        </article>
+        <article>
+          <div>
+            <p class="tag">TRITÓN</p>
+            <h2>Telemetría multicloud</h2>
+            <p>Monitoreo asíncrono, TaskGroup, manejo de fallos de red y cierre ordenado de recursos.</p>
+            <p class="tech">Python 3.12 · asyncio · TaskGroup · argparse · httpx · logging JSON · PEP 765</p>
+            <a href="https://github.com/FernandaPuca1811/triton_monitor" target="_blank" rel="noopener">Abrir repositorio</a>
+          </div>
+        </article>
+        <article>
+          <div>
+            <p class="tag">UPATECO</p>
+            <h2>Laboratorios de virtualización</h2>
+            <p>Máquinas virtuales independientes, administración de recursos, snapshots y documentación técnica.</p>
+            <p class="tech">VirtualBox · Git · GitHub</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section>
-      <h3>📫 Contacto</h3>
-      <p>Email: <a href="mailto:natumiranda.28@gmail.com">natumiranda.28@gmail.com</a></p>
-      <p>GitHub: <a href="https://github.com/natimiranda28" target="_blank">natimiranda28</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/maria-natalia-miranda-624452357/" target="_blank">Maria Natalia Miranda</a></p>
+    <section class="window" id="skills-window" role="dialog" aria-modal="false" aria-labelledby="skills-title">
+      <header class="titlebar">
+        <span class="titlebar-title"><img src="../img/educacion y certidicaciones.png" alt=""> <span id="skills-title">formacion_y_habilidades</span></span>
+        <div class="window-controls">
+          <button type="button" aria-label="Minimizar">_</button>
+          <button type="button" aria-label="Cerrar" class="close-window">×</button>
+        </div>
+      </header>
+      <div class="window-menu"><span>Archivo</span><span>Editar</span><span>Ver</span><span>Ayuda</span></div>
+      <div class="window-body skills-body">
+        <h2>Habilidades técnicas</h2>
+        <div class="skills-columns">
+          <article>
+            <h3>Cloud y seguridad</h3>
+            <p>GCP · AWS · IaaS · PaaS · SaaS · AWS Boto3 · EC2 · S3 · SQS · DLQ · LocalStack · Docker · Docker Compose</p>
+          </article>
+          <article>
+            <h3>Arquitectura y automatización</h3>
+            <p>EDA · Webhooks HTTP · HMAC-SHA256 · Idempotencia · Resiliencia · Exponential backoff · Jitter</p>
+          </article>
+          <article>
+            <h3>Infraestructura</h3>
+            <p>VirtualBox · UTM · Hipervisores · VM · vCPU · RAM · Disco virtual · Snapshots</p>
+          </article>
+          <article>
+            <h3>Observabilidad</h3>
+            <p>Logging JSON · ISO 8601 UTC · Trazabilidad · QueueHandler · QueueListener · Gzip</p>
+          </article>
+          <article>
+            <h3>Sistemas y redes</h3>
+            <p>Linux · Ubuntu · Debian · Kali Linux · Windows · macOS · IP · Subredes · DNS · Conectividad</p>
+          </article>
+          <article>
+            <h3>Desarrollo y herramientas</h3>
+            <p>Python · C · POO · HTML · CSS · Git · GitHub · FastAPI · Uvicorn · asyncio · pytest · Django · DRF · PostgreSQL · SQLite · JWT · OAuth · Telegram · Slack · Google Workspace · Microsoft 365 · Cursor</p>
+          </article>
+        </div>
+
+        <div class="resume-columns">
+          <article>
+            <h2>Educación</h2>
+            <p><strong>Tecnicatura Universitaria en Gestión de Infraestructura Cloud y DevOps</strong><br>UPATECO · Salta, Argentina<br><span>Abril 2026 – Octubre 2028 · En curso</span></p>
+            <h2>Idiomas</h2>
+            <p><strong>Español:</strong> Nativo<br><strong>Inglés:</strong> C1 avanzado · Lectura fluida de documentación técnica</p>
+          </article>
+          <article>
+            <h2>Certificaciones</h2>
+            <p><strong>AWS Cloud Ops — Provisioning and Orchestration</strong><br>AWS Entrena (Tidwit) · Septiembre 2026 · 30 minutos</p>
+            <p><strong>Arquitecto de Nube AWS</strong><br>AWS Entrena (Tidwit) · Octubre 2026 · 5 h 12 min</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-  </div>
+    <section class="window" id="contact-window" role="dialog" aria-modal="false" aria-labelledby="contact-title">
+      <header class="titlebar">
+        <span class="titlebar-title"><img src="../img/datos_contacto.png" alt=""> <span id="contact-title">datos_de_contacto.txt</span></span>
+        <div class="window-controls">
+          <button type="button" aria-label="Minimizar">_</button>
+          <button type="button" aria-label="Cerrar" class="close-window">×</button>
+        </div>
+      </header>
+      <div class="window-menu"><span>Archivo</span><span>Editar</span><span>Ver</span><span>Ayuda</span></div>
+      <div class="window-body contact-body">
+        <dl>
+          <dt>Ubicación</dt><dd>Salta, Argentina</dd>
+          <dt>Email</dt><dd><a href="mailto:natumiranda.28@gmail.com">natumi...@gmail.com</a></dd>
+          <dt>Teléfono</dt><dd><a href="tel:+5493874525145">+54 9 387 4525145</a></dd>
+          <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/maria-natalia-miranda28" target="_blank" rel="noopener">/maria-natalia-miranda28</a></dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/natimiranda28" target="_blank" rel="noopener">/natimiranda28</a></dd>
+        </dl>
+      </div>
+    </section>
+  </main>
 
+  <footer class="taskbar" aria-label="Barra de tareas">
+    <button class="start-button" type="button" aria-label="Menú inicio"><span class="start-logo">◈</span> Inicio</button>
+    <div class="taskbar-divider"></div>
+    <div class="active-tasks" aria-label="Ventanas abiertas"></div>
+    <div class="tray"><span>▣</span><time id="clock">12:00 PM</time></div>
+  </footer>
+
+  <script src="../CSS/JS/app.js"></script>
 </body>
 </html>
