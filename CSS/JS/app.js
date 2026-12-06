@@ -64,10 +64,14 @@ document.querySelectorAll(".close-window").forEach((button) => {
   });
 });
 
-document.querySelector(".start-button").addEventListener("click", () => {
+document.querySelector("#enter-button").addEventListener("click", () => {
   const startupSound = document.getElementById("startup-sound");
   startupSound.currentTime = 0;
-  startupSound.play().catch((error) => {
+  const playback = startupSound.play();
+  document.body.classList.add("entered");
+  document.getElementById("welcome-screen").hidden = true;
+
+  playback.catch((error) => {
     console.error("No se pudo reproducir el sonido de inicio:", error);
   });
 });

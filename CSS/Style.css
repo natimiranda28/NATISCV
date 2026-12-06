@@ -23,6 +23,93 @@ body {
   font-size: 13px;
 }
 
+body:not(.entered) .desktop,
+body:not(.entered) .taskbar {
+  visibility: hidden;
+}
+
+.login-screen {
+  position: fixed;
+  z-index: 200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 25, 55, 0.3);
+}
+
+.login-screen[hidden] {
+  display: none;
+}
+
+.login-card {
+  width: min(360px, 100%);
+  padding: 24px;
+  text-align: center;
+  background: var(--win-gray);
+  border-top: 3px solid #fff;
+  border-left: 3px solid #fff;
+  border-right: 3px solid #000;
+  border-bottom: 3px solid #000;
+  box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.25);
+}
+
+.login-eyebrow {
+  margin-bottom: 17px;
+  padding: 5px;
+  color: #fff;
+  background: var(--blue);
+  font-weight: bold;
+}
+
+.login-photo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 13px;
+  object-fit: cover;
+  border: 3px solid #fff;
+  border-right-color: #777;
+  border-bottom-color: #777;
+  border-radius: 50%;
+}
+
+.login-card h1 {
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+
+.login-name {
+  color: var(--blue);
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.login-hint {
+  margin: 13px 0 17px;
+}
+
+.enter-button {
+  min-width: 130px;
+  padding: 8px 20px;
+  background: var(--win-gray);
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  border-right: 2px solid #000;
+  border-bottom: 2px solid #000;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.enter-button:active {
+  border-top: 2px solid #000;
+  border-left: 2px solid #000;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+}
+
 .desktop {
   position: relative;
   height: calc(100vh - 38px);
