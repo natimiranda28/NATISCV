@@ -29,6 +29,14 @@ function addTask(windowElement) {
 }
 
 function openWindow(windowElement) {
+  if (window.matchMedia("(max-width: 760px)").matches) {
+    windows.forEach((openWindowElement) => {
+      if (openWindowElement !== windowElement) {
+        openWindowElement.classList.remove("active");
+      }
+    });
+  }
+
   windowElement.classList.add("active");
   windowElement.style.zIndex = ++topZ;
 

@@ -462,9 +462,16 @@ body {
   #projects-window,
   #skills-window,
   #contact-window {
-    top: 20px;
-    left: 88px;
-    width: calc(100vw - 98px);
+    top: 8px;
+    left: 6px;
+    width: calc(100vw - 12px);
+    max-height: calc(100vh - 52px);
+    max-height: calc(100dvh - 52px);
+  }
+
+  .window-body {
+    max-height: calc(100vh - 140px);
+    max-height: calc(100dvh - 140px);
   }
 
   .profile-body {
