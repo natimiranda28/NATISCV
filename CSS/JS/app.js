@@ -71,35 +71,50 @@ windows.forEach((windowElement) => {
 });
 
 document.querySelectorAll(".titlebar").forEach((titlebar) => {
-  titlebar.addEventListener("mousedown", (event) => {
-    if (event.target.closest("button")) return;
+  let dragState = null;
+
+  titlebar.addEventListener("pointerdown", (event) => {
+    if (event.target.closest("button") || !event.isPrimary) return;
 
     const windowElement = titlebar.closest(".window");
+    const desktop = document.querySelector(".desktop");
     const startRect = windowElement.getBoundingClientRect();
-    const startX = event.clientX;
-    const startY = event.clientY;
-
+    const desktopRect = desktop.getBoundingClientRect();
+    dragState = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      startLeft: startRect.left - desktopRect.left,
+      startTop: startRect.top - desktopRect.top
+    };
     windowElement.style.zIndex = ++topZ;
-
-    function moveWindow(moveEvent) {
-      const desktopRect = document.querySelector(".desktop").getBoundingClientRect();
-      const nextLeft = startRect.left + moveEvent.clientX - startX;
-      const nextTop = startRect.top + moveEvent.clientY - startY;
-      const maxLeft = desktopRect.width - windowElement.offsetWidth;
-      const maxTop = desktopRect.height - 38 - windowElement.offsetHeight;
-
-      windowElement.style.left = `${Math.max(88, Math.min(nextLeft, maxLeft))}px`;
-      windowElement.style.top = `${Math.max(10, Math.min(nextTop, maxTop))}px`;
-    }
-
-    function stopMoving() {
-      document.removeEventListener("mousemove", moveWindow);
-      document.removeEventListener("mouseup", stopMoving);
-    }
-
-    document.addEventListener("mousemove", moveWindow);
-    document.addEventListener("mouseup", stopMoving);
+    titlebar.setPointerCapture(event.pointerId);
+    event.preventDefault();
   });
+
+  titlebar.addEventListener("pointermove", (event) => {
+    if (!dragState || event.pointerId !== dragState.pointerId) return;
+
+    const windowElement = titlebar.closest(".window");
+    const desktopRect = document.querySelector(".desktop").getBoundingClientRect();
+    const minLeft = window.matchMedia("(max-width: 760px)").matches ? 6 : 88;
+    const maxLeft = Math.max(minLeft, desktopRect.width - windowElement.offsetWidth);
+    const maxTop = Math.max(10, desktopRect.height - windowElement.offsetHeight);
+    const nextLeft = dragState.startLeft + event.clientX - dragState.startX;
+    const nextTop = dragState.startTop + event.clientY - dragState.startY;
+
+    windowElement.style.left = `${Math.max(minLeft, Math.min(nextLeft, maxLeft))}px`;
+    windowElement.style.top = `${Math.max(10, Math.min(nextTop, maxTop))}px`;
+  });
+
+  function stopDragging(event) {
+    if (!dragState || event.pointerId !== dragState.pointerId) return;
+    dragState = null;
+  }
+
+  titlebar.addEventListener("pointerup", stopDragging);
+  titlebar.addEventListener("pointercancel", stopDragging);
+  titlebar.addEventListener("lostpointercapture", stopDragging);
 });
 
 openWindow(document.getElementById("profile-window"));

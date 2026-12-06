@@ -123,6 +123,7 @@ body {
   padding: 3px 3px 3px 5px;
   cursor: move;
   user-select: none;
+  touch-action: none;
 }
 
 .titlebar-title {
