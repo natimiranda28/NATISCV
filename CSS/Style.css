@@ -374,6 +374,10 @@ body {
 }
 
 .start-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   height: 29px;
   min-width: 82px;
   border-top: 2px solid #fff;
@@ -385,9 +389,11 @@ body {
   font-weight: bold;
 }
 
-.start-logo {
-  color: #000080;
-  font-size: 16px;
+.start-button img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  image-rendering: pixelated;
 }
 
 .taskbar-divider {

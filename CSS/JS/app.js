@@ -64,6 +64,14 @@ document.querySelectorAll(".close-window").forEach((button) => {
   });
 });
 
+document.querySelector(".start-button").addEventListener("click", () => {
+  const startupSound = document.getElementById("startup-sound");
+  startupSound.currentTime = 0;
+  startupSound.play().catch((error) => {
+    console.error("No se pudo reproducir el sonido de inicio:", error);
+  });
+});
+
 windows.forEach((windowElement) => {
   windowElement.addEventListener("mousedown", () => {
     windowElement.style.zIndex = ++topZ;
