@@ -186,6 +186,12 @@ body:not(.entered) .taskbar {
   width: min(690px, calc(100vw - 180px));
 }
 
+#videos-window {
+  top: 48px;
+  left: 250px;
+  width: min(760px, calc(100vw - 180px));
+}
+
 #skills-window {
   top: 32px;
   left: 270px;
@@ -376,6 +382,33 @@ body:not(.entered) .taskbar {
   text-decoration: underline;
 }
 
+.video-list {
+  display: grid;
+  gap: 12px;
+  background: #f7f7ff;
+}
+
+.video-card {
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #a3a3a3;
+  border-left: 5px solid var(--pink);
+  box-shadow: 2px 2px 0 #ddd;
+}
+
+.video-card h2 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.video-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #000;
+}
+
 .skills-body h2 {
   margin: 5px 0 10px;
   font-size: 17px;
@@ -554,6 +587,7 @@ body:not(.entered) .taskbar {
   .window,
   #profile-window,
   #projects-window,
+  #videos-window,
   #skills-window,
   #contact-window {
     top: 8px;
