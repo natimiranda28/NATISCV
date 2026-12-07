@@ -28,16 +28,31 @@ function addTask(windowElement) {
   return button;
 }
 
+function stopWindowMedia(windowElement) {
+  windowElement.querySelectorAll("iframe").forEach((frame) => {
+    if (!frame.dataset.originalSrc) frame.dataset.originalSrc = frame.src;
+    frame.src = "about:blank";
+  });
+}
+
+function resumeWindowMedia(windowElement) {
+  windowElement.querySelectorAll("iframe[data-original-src]").forEach((frame) => {
+    frame.src = frame.dataset.originalSrc;
+  });
+}
+
 function openWindow(windowElement) {
   if (window.matchMedia("(max-width: 760px)").matches) {
     windows.forEach((openWindowElement) => {
-      if (openWindowElement !== windowElement) {
+      if (openWindowElement !== windowElement && openWindowElement.classList.contains("active")) {
+        stopWindowMedia(openWindowElement);
         openWindowElement.classList.remove("active");
       }
     });
   }
 
   windowElement.classList.add("active");
+  resumeWindowMedia(windowElement);
   windowElement.style.zIndex = ++topZ;
 
   document.querySelectorAll(".task-button").forEach((button) => {
@@ -57,6 +72,7 @@ document.querySelectorAll("[data-window]").forEach((icon) => {
 document.querySelectorAll(".close-window").forEach((button) => {
   button.addEventListener("click", () => {
     const windowElement = button.closest(".window");
+    stopWindowMedia(windowElement);
     windowElement.classList.remove("active");
 
     const task = document.querySelector(`[data-task="${windowElement.id}"]`);
